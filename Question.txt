@@ -1,0 +1,209 @@
+# **Java Programming Exercises**
+
+**Topics:** Variables, Data Types, User Input, and Operators\
+**Level:** Class 11 – Computer Engineering (Beginner to Intermediate)
+
+These exercises are designed to help students develop logical thinking and practical Java programming skills. They progress from basic variable declarations to problems combining multiple concepts.
+
+## **Level 1: Basic – Variables and Data Types**
+
+_Focus: Declaring variables, assigning values, and displaying output._
+
+1. **Student Information:** Declare variables to store a student's name, age, class, section, and percentage. Display all the information.
+2. **Employee Details:** Store an employee's ID, name, salary, and department using appropriate data types. Display the details.
+3. **Rectangle Calculation:** Declare two variables for length and breadth. Calculate and display the area and perimeter of a rectangle.
+
+   Formula: \\(F = (C \times 9/5) + 32\\)
+
+4. **Simple Interest:** Declare variables for principal, rate, and time. Calculate simple interest.
+
+   Formula: \\(SI = \frac{P \times T \times R}{100}\\)
+
+5. **Swap Two Variables:** Declare two integer variables and swap their values using a third variable.
+6. **Swap Without Third Variable:** Swap two integer variables without using a third variable.
+
+## **Level 2: User Input**
+
+_Focus: Using the Scanner class to accept input from users._
+
+8. **Personal Information:** Ask the user to enter their name, age, address, and phone number. Display the entered information.
+9. **Addition of Two Numbers:** Accept two numbers from the user and display their sum.
+10. **Area of a Circle:** Ask the user to enter the radius and calculate the area of the circle.
+
+    Formula: \\(Area = 3.14 \times r \times r\\)
+
+11. **Student Marks:** Accept marks in five subjects. Calculate and display:
+    - Total marks
+    - Average marks
+    - Percentage
+12. **Salary Calculator:** Accept basic salary, house rent allowance (HRA), and dearness allowance (DA). Calculate gross salary.
+
+    Formula: Gross Salary = Basic Salary + HRA + DA
+
+13. **Distance Converter:** Accept distance in kilometers and convert it into meters and centimeters.
+14. **Age Calculator:** Accept the user's birth year and current year. Calculate their approximate age.
+
+## **Level 3: Operators**
+
+_Focus: Arithmetic, relational, logical, assignment, and increment/decrement operators._
+
+15. **Arithmetic Operations:** Accept two integers and display their:
+    - Addition
+    - Subtraction
+    - Multiplication
+    - Division
+    - Modulus
+16. **Even or Odd:** Accept an integer and determine whether it is even or odd using the modulus operator.
+17. **Positive, Negative, or Zero:** Accept a number and determine whether it is positive, negative, or zero using relational operators.
+18.
+19.
+20. **Logical Operators:** Accept two integer values and check whether:
+    - Both numbers are positive.
+    - At least one number is positive.
+    - Both numbers are even.
+21. **Assignment Operators:** Declare an integer variable with an initial value of 20. Perform the following operations and display the result after each operation:
+    - `+= 5`
+    - `-= 3`
+    - `*= 2`
+    - `/= 4`
+    - `%= 3`
+
+## **Level 4: Application-Based Problems**
+
+_Focus: Combining variables, data types, user input, and operators._
+
+22. **Electricity Bill Calculator**
+
+    Ask the user to enter the number of electricity units consumed. Calculate the bill using the following rates:
+
+    \| Units consumed | Rate per unit |\
+    \|---|---:|\
+    \| First 20 units | Rs. 5 |\
+    \| Next 30 units | Rs. 7 |\
+    \| Remaining units | Rs. 10 |
+
+    For this exercise, assume a flat progressive rate calculation without additional charges.
+
+23. **Shopping Bill**
+
+    Ask the user to enter:
+    - Product name
+    - Quantity
+    - Price per item
+
+    Calculate the total price, discount (10%), and final amount.
+
+24. **Time Converter**
+
+    Accept time in seconds and convert it into hours, minutes, and remaining seconds.
+
+25. **Bank Account Calculator**
+
+    Accept the initial bank balance, deposited amount, and withdrawn amount. Calculate and display the final balance.
+
+26. **Average Speed Calculator**
+
+    Accept distance in kilometers and time in hours. Calculate average speed in km/hr.
+
+    Formula: Speed = Distance / Time
+
+27. **Exam Result Calculator**
+
+    Accept marks in three subjects. Calculate total and average marks. Also display whether the student has scored above 40 in every subject using logical operators.
+
+28. **Gross and Net Salary**
+
+    Accept basic salary. Calculate:
+    - HRA = 20% of basic salary
+    - DA = 15% of basic salary
+    - Tax = 10% of basic salary
+    - Gross salary
+    - Net salary
+
+29. **BMI Calculator**
+
+    Accept weight in kilograms and height in meters. Calculate BMI.
+
+    Formula:
+
+    \\[\
+    BMI = \frac{Weight}{Height \times Height}\
+    \\]
+
+30. **Product Discount Calculator**
+
+    Accept the original price and discount percentage. Calculate the discount amount and final selling price.
+
+## **Level 5: Challenge Exercises**
+
+These problems require students to think carefully about expressions, data types, and operator precedence.
+
+31\. **Expression Evaluation:** Predict the output before executing the following code.
+
+```
+int a = 10, b = 5, c = 2;
+
+int result = a + b * c;
+System.out.println(result);
+
+result = (a + b) * c;
+System.out.println(result);
+
+result = a / b + c * 3;
+System.out.println(result);
+```
+
+32\. **Integer vs Double Division:** Write a program to demonstrate the difference between integer division and floating-point division.
+
+```
+int a = 17;
+int b = 5;
+```
+
+Display the results of `a / b` and `a / (double)b`.
+
+33\. **Type Conversion:** Accept an integer from the user and convert it into:
+
+- double
+- float
+- String
+
+Display the converted values.
+
+34. **Last Digit Extraction:** Accept a three-digit integer and extract its last digit using the modulus operator.
+35. **Digit Reversal:** Accept a three-digit number and reverse it using arithmetic operators only.
+
+Example: Input = 123, Output = 321.
+
+36. **Minutes to Hours:** Accept total minutes and convert them into hours and remaining minutes without using loops or conditional statements.
+37. **Operator Precedence Challenge:** Write a program to evaluate the following expression and display the result.
+
+```
+int result = 20 + 10 * 5 - 30 / 3;
+```
+
+Explain the order in which Java evaluates the operators.
+
+## **Suggested classroom assessment**
+
+| Level       | Exercises | Suggested marks |
+| ----------- | --------- | --------------- |
+| Basic       | 1–7       | 7 × 2 = 14      |
+| User Input  | 8–14      | 7 × 3 = 21      |
+| Operators   | 15–21     | 7 × 3 = 21      |
+| Application | 22–30     | 9 × 5 = 45      |
+| Challenge   | 31–37     | 7 × 4 = 28      |
+| **Total**   | **37**    | **129**         |
+
+## **Practical classroom rules**
+
+Ask students to follow these rules while solving the exercises:
+
+1. Every program must use the `main()` method.
+2. Use meaningful variable names.
+3. Choose appropriate data types (`int`, `double`, `float`, `char`, `boolean`, `String`).
+4. Use `Scanner` for user input wherever required.
+5. Display output with meaningful messages.
+6. Do not use `if-else`, loops, or arrays unless an exercise explicitly requires them. This keeps the focus on the current chapters.
+
+**My teaching recommendation:** Start with exercises 1–14 individually, then give exercises 15–30 as lab assignments. Use exercises 31–37 for a classroom quiz or practical examination. This will help students understand the concepts before moving into conditional statements and loops.
